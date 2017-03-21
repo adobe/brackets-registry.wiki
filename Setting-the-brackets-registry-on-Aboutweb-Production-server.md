@@ -1,4 +1,4 @@
-# Configuring the main brackets-registry 
+# Configuring the main brackets-registry server
 1. First check if any process is already running for brackets-registry by `ps aux | grep app.js`, if yes then you need to kill the process using `kill <PID>`
 2. Make sure you are logged as root user, otherwise you won't have permissions to kill or create a process.
 3. Switch to the brackets-registry server by `cd /var/apps/brackets-registry`. This is a clone of the brackets-registry on master branch.
